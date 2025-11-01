@@ -1,0 +1,28 @@
+body {
+  font-family: 'Courier New', monospace;
+  background: linear-gradient(to right, #1bca81, #0072ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock-container {
+  background: white;
+  padding: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#clock {
+  font-size: 3em;
+  font-weight: bold;
+  color: #0072ff;
+  letter-spacing: 2px;
+}
